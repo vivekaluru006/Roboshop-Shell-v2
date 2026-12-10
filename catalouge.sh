@@ -51,11 +51,11 @@ validate $? "Removing old code"
 mkdir -p /app
 validate $? "Creating app directory"
 
-curl -L -o /tmp/catalouge.zip https://raw.githubusercontent.com/daws-92s/roboshop-documentation/refs/heads/main/artifacts/catalouge-v4.zip &>> $logs_file
+curl -L -o /tmp/catalogue.zip https://raw.githubusercontent.com/daws-92s/roboshop-documentation/refs/heads/main/artifacts/catalogue-v4.zip &>> $logs_file
 validate $? "Downloading catalouge"
 
 cd /app
-unzip /tmp/catalouge.zip &>> $logs_file
+unzip /tmp/catalogue.zip &>> $logs_file
 validate $? "Unzipping catalouge"
 
 npm install &>> $logs_file
